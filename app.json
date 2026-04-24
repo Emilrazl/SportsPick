@@ -16,6 +16,11 @@
       },
       "package": "com.sportspick.app"
     },
-    "backgroundColor": "#0a0a0a"
+    "backgroundColor": "#0a0a0a",
+    "extra": {
+      "eas": {
+        "projectId": "d5c69408-35c1-496f-9449-6d201ea0e08f"
+      }
+    }
   }
 }
